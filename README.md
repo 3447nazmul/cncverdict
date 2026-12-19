@@ -2,7 +2,7 @@
 
 ![cncverdict demo](examples/demo.png)
 
-Text or shapes in, checked G-code and preview out — before the board is ruined. One tiny pure-Rust binary (463 KB, zero crates,
+Text or shapes in, checked G-code and preview out — before the board is ruined. One tiny pure-Rust binary (475 KB, zero crates,
 no downloads, works offline): JSON spec in, picture + JSON verdict out.
 Built for AI agents first — CLI, MCP server and agent skill included —
 and equally usable by a human in a terminal.
